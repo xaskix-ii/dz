@@ -1,0 +1,2 @@
+# Команда по запуску PostgreSQL
+docker run -d --name mpg -e POSTGRES_PASSWORD=123 -v /home/user/data/:/var/lib/postgresql postgres
